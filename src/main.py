@@ -1,6 +1,6 @@
 import pandas as pd
 from data_loader import load_data
-from analysis import print_basic_information,check_missing_values,check_duplicates,analyze_attrition,analyze_department,analyze_job_role,analyze_overtime
+from analysis import print_basic_information,check_missing_values,check_duplicates,analyze_attrition,analyze_department,analyze_job_role,analyze_overtime,salary_vs_attrition,experience_vs_attrition
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
@@ -103,3 +103,5 @@ plt.savefig("output/correlation_heatmap.png")
 plt.show()
 analyze_job_role(df)
 analyze_overtime(df)
+salary_vs_attrition(df)
+experience_vs_attrition(df)

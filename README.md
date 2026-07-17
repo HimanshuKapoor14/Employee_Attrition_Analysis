@@ -35,6 +35,21 @@ Employee-Attrition-Analysis/
 ├── README.md
 └── .gitignore
 ```
+## Key Insights
+
+- Employees with lower job satisfaction showed higher attrition.
+- Overtime employees had a higher turnover rate.
+- Attrition varied across departments and job roles.
+- Lower average salary was associated with higher attrition.
+- Employees with fewer years of experience were more likely to leave.
+
+## Recommendations
+
+- Improve employee engagement and job satisfaction.
+- Monitor overtime workload.
+- Review compensation strategies.
+- Strengthen retention programs for new employees.
+- Focus HR efforts on high-attrition departments.
 
 ## How to Run
 

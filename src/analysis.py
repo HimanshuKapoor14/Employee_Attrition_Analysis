@@ -66,3 +66,23 @@ def analyze_overtime(df):
     plt.tight_layout()
     plt.savefig("output/overtime_distribution.png")
     plt.show()
+
+def salary_vs_attrition(df):
+    plt.figure(figsize=(8,5))
+    df.groupby("Attrition")["MonthlyIncome"].mean().plot(kind="bar")
+    plt.title("Average Salary by Attrition")
+    plt.xlabel("Attrition")
+    plt.ylabel("Average Monthly Income")
+    plt.tight_layout()
+    plt.savefig("output/salary_vs_attrition.png")
+    plt.show()
+
+def experience_vs_attrition(df):
+    plt.figure(figsize=(8,5))
+    df.groupby("Attrition")["YearsAtCompany"].mean().plot(kind="bar")
+    plt.title("Work Experience by Attrition")
+    plt.xlabel("Attrition")
+    plt.ylabel("Average Years at Company")
+    plt.tight_layout()
+    plt.savefig("output/experience_vs_attrition.png")
+    plt.show()
